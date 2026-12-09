@@ -27,8 +27,13 @@ public class Plugin : PluginBase
         services.AddRule<SzAlarmRuleSettings, SzAlarmRuleSettingsControl>(
             "szalarm.hasAlarm", "存在深圳气象预警", "\ue7ba", SzAlarmRules.HasAlarmHandler);
 
+<<<<<<< HEAD
         // 注册预警提醒提供方（仅提供弹窗能力，不自动触发）
         services.AddNotificationProvider<SzAlarmNotificationProvider>();
+=======
+        // 注册预警提醒提供方（仅提供弹窗能力，不自动触发；带设置面板：图标来源与圆角）
+        services.AddNotificationProvider<SzAlarmNotificationProvider, SzAlarmNotificationProviderSettingsControl>();
+>>>>>>> 9df6c4a37d4fad2269ae18387ca75776109f3444
 
         // 注册行动：手动触发时弹出深圳气象预警提醒
         services.AddAction<SzAlarmAlertAction, SzAlarmAlertActionSettingsControl>();
