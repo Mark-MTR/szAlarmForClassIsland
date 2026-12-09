@@ -29,10 +29,7 @@ public partial class SzAlarmRuleSettingsControl : RuleSettingsControlBase<SzAlar
         _timer.Tick += (_, _) => UpdatePreview();
         Loaded += OnLoaded;
         Unloaded += (_, _) => _timer.Stop();
-<<<<<<< HEAD
-=======
 		CbExclusive.Click += OnExclusiveChanged;
->>>>>>> 9df6c4a37d4fad2269ae18387ca75776109f3444
     }
 
     private void OnLoaded(object? sender, RoutedEventArgs e)
@@ -43,10 +40,7 @@ public partial class SzAlarmRuleSettingsControl : RuleSettingsControlBase<SzAlar
             TbRegions.Text = Settings.Regions ?? "";
             TbTypes.Text = Settings.Types ?? "";
             TbLevels.Text = Settings.Levels ?? "";
-<<<<<<< HEAD
-=======
             CbExclusive.IsChecked = Settings.ExclusiveType;
->>>>>>> 9df6c4a37d4fad2269ae18387ca75776109f3444
         }
         UpdatePreview();
         _timer.Start();
@@ -61,8 +55,6 @@ public partial class SzAlarmRuleSettingsControl : RuleSettingsControlBase<SzAlar
         Settings.Levels = TbLevels.Text;
         UpdatePreview();
     }
-<<<<<<< HEAD
-=======
 	
 	private void OnExclusiveChanged(object? sender, RoutedEventArgs e)
 	{
@@ -70,7 +62,6 @@ public partial class SzAlarmRuleSettingsControl : RuleSettingsControlBase<SzAlar
 		Settings.ExclusiveType = CbExclusive.IsChecked == true;
 		UpdatePreview();
 	}
->>>>>>> 9df6c4a37d4fad2269ae18387ca75776109f3444
 
     private void UpdatePreview()
     {
@@ -84,10 +75,6 @@ public partial class SzAlarmRuleSettingsControl : RuleSettingsControlBase<SzAlar
         var typePart = types.Count == 0 ? "任意灾害" : "种类含「" + string.Join("、", types) + "」";
         var levelPart = levels.Count == 0 ? "任意级别" : "级别为「" + string.Join("、", levels) + "」";
 
-<<<<<<< HEAD
-        PreviewSentence.Text =
-            $"当 {regionPart} 有 {levelPart} 的 {typePart} 预警时，判定为「存在预警」。三者需同时满足。";
-=======
         if (Settings.ExclusiveType)
         {
             PreviewSentence.Text =
@@ -98,7 +85,6 @@ public partial class SzAlarmRuleSettingsControl : RuleSettingsControlBase<SzAlar
             PreviewSentence.Text =
                 $"当 {regionPart} 有 {levelPart} 的 {typePart} 预警时，判定为「存在预警」。三者需同时满足。";
         }
->>>>>>> 9df6c4a37d4fad2269ae18387ca75776109f3444
 
         var count = SzAlarmRules.CountMatches(Settings);
         if (SzAlarmService.Current is null)

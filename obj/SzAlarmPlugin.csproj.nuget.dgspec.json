@@ -1,19 +1,6 @@
 {
   "format": 1,
   "restore": {
-<<<<<<< HEAD
-    "C:\\Users\\HiteVision\\Downloads\\临时终\\SzAlarmPlugin\\SzAlarmPlugin.csproj": {}
-  },
-  "projects": {
-    "C:\\Users\\HiteVision\\Downloads\\临时终\\SzAlarmPlugin\\SzAlarmPlugin.csproj": {
-      "version": "1.0.0",
-      "restore": {
-        "projectUniqueName": "C:\\Users\\HiteVision\\Downloads\\临时终\\SzAlarmPlugin\\SzAlarmPlugin.csproj",
-        "projectName": "SzAlarmPlugin",
-        "projectPath": "C:\\Users\\HiteVision\\Downloads\\临时终\\SzAlarmPlugin\\SzAlarmPlugin.csproj",
-        "packagesPath": "C:\\Users\\HiteVision\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\HiteVision\\Downloads\\临时终\\SzAlarmPlugin\\obj\\",
-=======
     "C:\\Users\\HiteVision\\Downloads\\SzAlarmPlugin\\SzAlarmPlugin.csproj": {}
   },
   "projects": {
@@ -25,7 +12,6 @@
         "projectPath": "C:\\Users\\HiteVision\\Downloads\\SzAlarmPlugin\\SzAlarmPlugin.csproj",
         "packagesPath": "C:\\Users\\HiteVision\\.nuget\\packages\\",
         "outputPath": "C:\\Users\\HiteVision\\Downloads\\SzAlarmPlugin\\obj\\",
->>>>>>> 9df6c4a37d4fad2269ae18387ca75776109f3444
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\HiteVision\\AppData\\Roaming\\NuGet\\NuGet.Config"

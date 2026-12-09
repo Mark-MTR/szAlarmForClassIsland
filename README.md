@@ -1,7 +1,3 @@
-<<<<<<< HEAD
-# szAlarmForClassIsland
-
-=======
 # 深圳气象预警（ClassIsland 2 插件）
 
 从深圳市气象台实时接口拉取气象预警信号，在主界面横排显示；同时提供**自定义规则**、**提醒**与**行动**，让预警能自动触发上课/下课提示、弹窗提醒等。
@@ -290,4 +286,3 @@ dotnet build -c Release
 - 官方图标：`https://weather.sz.gov.cn/alarmIcon/{icon}.png`（`icon` 为接口字段名，如 `taifengchengse`）
 
 预警信息版权归深圳市气象台所有，本插件仅做展示。
->>>>>>> 9df6c4a37d4fad2269ae18387ca75776109f3444

@@ -15,28 +15,6 @@ build_property.PlatformNeutralAssembly =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = SzAlarmPlugin
-<<<<<<< HEAD
-build_property.ProjectDir = C:\Users\HiteVision\Downloads\临时终\SzAlarmPlugin\
-build_property.EnableComHosting = 
-build_property.EnableGeneratedComInterfaceComImportInterop = 
-
-[C:/Users/HiteVision/Downloads/临时终/SzAlarmPlugin/Actions/SzAlarmAlertActionSettingsControl.axaml]
-build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
-
-[C:/Users/HiteVision/Downloads/临时终/SzAlarmPlugin/Components/SzAlarmComponent.axaml]
-build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
-
-[C:/Users/HiteVision/Downloads/临时终/SzAlarmPlugin/Components/SzAlarmComponentSettingsControl.axaml]
-build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
-
-[C:/Users/HiteVision/Downloads/临时终/SzAlarmPlugin/Notifications/SzAlarmMaskControl.axaml]
-build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
-
-[C:/Users/HiteVision/Downloads/临时终/SzAlarmPlugin/Notifications/SzAlarmNotificationControl.axaml]
-build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
-
-[C:/Users/HiteVision/Downloads/临时终/SzAlarmPlugin/SzAlarmRuleSettingsControl.axaml]
-=======
 build_property.ProjectDir = C:\Users\HiteVision\Downloads\SzAlarmPlugin\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
@@ -60,5 +38,4 @@ build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml
 
 [C:/Users/HiteVision/Downloads/SzAlarmPlugin/SzAlarmRuleSettingsControl.axaml]
->>>>>>> 9df6c4a37d4fad2269ae18387ca75776109f3444
 build_metadata.AdditionalFiles.SourceItemGroup = AvaloniaXaml

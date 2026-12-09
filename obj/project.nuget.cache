@@ -1,14 +1,8 @@
 {
   "version": 2,
-<<<<<<< HEAD
-  "dgSpecHash": "JzciYtmWmbw=",
-  "success": true,
-  "projectFilePath": "C:\\Users\\HiteVision\\Downloads\\临时终\\SzAlarmPlugin\\SzAlarmPlugin.csproj",
-=======
   "dgSpecHash": "DvJ0h13rKgI=",
   "success": true,
   "projectFilePath": "C:\\Users\\HiteVision\\Downloads\\SzAlarmPlugin\\SzAlarmPlugin.csproj",
->>>>>>> 9df6c4a37d4fad2269ae18387ca75776109f3444
   "expectedPackageFiles": [
     "C:\\Users\\HiteVision\\.nuget\\packages\\asyncimageloader.avalonia\\3.3.0\\asyncimageloader.avalonia.3.3.0.nupkg.sha512",
     "C:\\Users\\HiteVision\\.nuget\\packages\\avalonia\\11.3.6\\avalonia.11.3.6.nupkg.sha512",

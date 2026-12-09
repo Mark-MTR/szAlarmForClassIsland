@@ -13,11 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SzAlarmPlugin")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-<<<<<<< HEAD
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
-=======
 [assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cacf585c08ed407be3e4de954707fd5eedccac60")]
->>>>>>> 9df6c4a37d4fad2269ae18387ca75776109f3444
 [assembly: System.Reflection.AssemblyProductAttribute("SzAlarmPlugin")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SzAlarmPlugin")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

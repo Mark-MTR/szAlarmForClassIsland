@@ -8,11 +8,7 @@ namespace SzAlarmPlugin.Models;
 public class SzAlarmComponentSettings : ObservableObject
 {
     /// <summary>
-<<<<<<< HEAD
-    /// 显示模式（在按地区过滤之后生效）：
-=======
     /// 显示模式（在按地区/类型过滤之后生效）：
->>>>>>> 9df6c4a37d4fad2269ae18387ca75776109f3444
     /// 0 = 所有预警；1 = 最高级别（含并列）；2 = 最新一条；3 = 每种预警中级别最高的一条。
     /// </summary>
     private int _displayMode = 0;
@@ -62,6 +58,70 @@ public class SzAlarmComponentSettings : ObservableObject
         set { if (value == _showLevel) return; _showLevel = value; OnPropertyChanged(); }
     }
 
+    /// <summary>是否给预警名字（类型文字）上色。默认关闭。</summary>
+    private bool _colorName;
+    public bool ColorName
+    {
+        get => _colorName;
+        set { if (value == _colorName) return; _colorName = value; OnPropertyChanged(); }
+    }
+
+    /// <summary>是否给预警级别文字上色。默认关闭。</summary>
+    private bool _colorLevel;
+    public bool ColorLevel
+    {
+        get => _colorLevel;
+        set { if (value == _colorLevel) return; _colorLevel = value; OnPropertyChanged(); }
+    }
+
+    /// <summary>未知级别（无级别或无法识别）文字色号。</summary>
+    private string _unknownColor = "#9E9E9E";
+    public string UnknownColor
+    {
+        get => _unknownColor;
+        set { if (value == _unknownColor) return; _unknownColor = value; OnPropertyChanged(); }
+    }
+
+    /// <summary>白色预警文字色号。</summary>
+    private string _whiteColor = "#FFFFFF";
+    public string WhiteColor
+    {
+        get => _whiteColor;
+        set { if (value == _whiteColor) return; _whiteColor = value; OnPropertyChanged(); }
+    }
+
+    /// <summary>蓝色预警文字色号。</summary>
+    private string _blueColor = "#42A5F5";
+    public string BlueColor
+    {
+        get => _blueColor;
+        set { if (value == _blueColor) return; _blueColor = value; OnPropertyChanged(); }
+    }
+
+    /// <summary>黄色预警文字色号。</summary>
+    private string _yellowColor = "#FFCA28";
+    public string YellowColor
+    {
+        get => _yellowColor;
+        set { if (value == _yellowColor) return; _yellowColor = value; OnPropertyChanged(); }
+    }
+
+    /// <summary>橙色预警文字色号。</summary>
+    private string _orangeColor = "#FF9800";
+    public string OrangeColor
+    {
+        get => _orangeColor;
+        set { if (value == _orangeColor) return; _orangeColor = value; OnPropertyChanged(); }
+    }
+
+    /// <summary>红色预警文字色号。</summary>
+    private string _redColor = "#EF5350";
+    public string RedColor
+    {
+        get => _redColor;
+        set { if (value == _redColor) return; _redColor = value; OnPropertyChanged(); }
+    }
+
     /// <summary>图标尺寸（像素）。</summary>
     private double _iconSize = 22;
     public double IconSize
@@ -89,8 +149,6 @@ public class SzAlarmComponentSettings : ObservableObject
         set { if (value == _regionFilter) return; _regionFilter = value; OnPropertyChanged(); }
     }
 
-<<<<<<< HEAD
-=======
     /// <summary>
     /// 预警类型排除关键词，空格分隔。当预警类型与其中任一关键词完全相等时，
     /// 忽略（不显示）这条预警（“雷暴”不会误伤“雷暴大风”）；留空表示不排除任何类型。
@@ -102,7 +160,6 @@ public class SzAlarmComponentSettings : ObservableObject
         set { if (value == _typeFilter) return; _typeFilter = value; OnPropertyChanged(); }
     }
 
->>>>>>> 9df6c4a37d4fad2269ae18387ca75776109f3444
     /// <summary>无预警时是否显示占位文字。</summary>
     private bool _showPlaceholderText;
     public bool ShowPlaceholderText

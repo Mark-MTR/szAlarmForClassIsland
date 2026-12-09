@@ -9,6 +9,7 @@
                         AttachedToVisualTree="Control_OnAttachedToVisualTree">
     <controls:ComponentBase.Resources>
         <conv:DoubleToCornerRadiusConverter x:Key="DoubleToCornerRadius"/>
+        <conv:AlarmTextBrushConverter x:Key="AlarmTextBrush"/>
     </controls:ComponentBase.Resources>
     <Grid VerticalAlignment="Stretch">
         <ItemsControl x:Name="AlarmItems">
@@ -30,16 +31,18 @@
                                    Width="{Binding #Root.Settings.IconSize}"
                                    VerticalAlignment="Center"/>
                         </Border>
-                        <TextBlock Text="{Binding Item.AlarmType}"
+                        <TextBlock Text="{Binding Item.Type}"
+                                   Foreground="{Binding ., Converter={StaticResource AlarmTextBrush}, ConverterParameter=Name}"
                                    IsVisible="{Binding #Root.Settings.ShowText}"
                                    VerticalAlignment="Center"
                                    FontSize="{DynamicResource MainWindowSecondaryFontSize}"/>
-                        <TextBlock Text="{Binding Item.AlarmColor}"
+                        <TextBlock Text="{Binding Item.Color}"
+                                   Foreground="{Binding ., Converter={StaticResource AlarmTextBrush}, ConverterParameter=Level}"
                                    IsVisible="{Binding #Root.Settings.ShowLevel}"
                                    VerticalAlignment="Center"
                                    FontSize="{DynamicResource MainWindowSecondaryFontSize}"/>
                         <ToolTip.Tip>
-                            <TextBlock Text="{Binding Item.Str}" TextWrapping="Wrap" MaxWidth="320"/>
+                            <TextBlock Text="{Binding Item.Text}" TextWrapping="Wrap" MaxWidth="320"/>
                         </ToolTip.Tip>
                     </StackPanel>
                 </DataTemplate>
